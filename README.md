@@ -1,4 +1,4 @@
-# CPS630 Group 36 Web-Application
+# Hangman Web-Application
 
 ## Overview
 
@@ -203,10 +203,6 @@ The backend server exposes the following REST API endpoints:
 -   Deletes a word from a category.
 -   Requires authentication and admin access.
 
-# Reflection
 
-This project demonstrates the development of a full-stack MERN web application using React, Node.js, Express, and MongoDB. Compared to the previous CRUD-focused version, this final submission extends the application by adding authentication, role-based access, and real-time multiplayer communication through Socket.io.
-
-One challenge encountered during development was implementing the multiplayer functionality in a way that kept all players synchronized during the game. Since the project used Socket.io for real-time communication, it was important to correctly handle room joining, game start events, round updates, score updates, and disconnection without breaking game flow. Another challenge was designing the application so that admin-only features, such as editing categories and words, remained separate from gameplay features for regular users.
 
 A major success of the project was successfully adding authentication and role-based access control to the application. Users were able to register and log in, while admin users were given additional access to the editor page and protected routes. Another success was extending the original Hangman idea into a more complete final project by supporting both single-player and multiplayer gameplay, which made the application more interactive and better aligned with the final assignment requirements.

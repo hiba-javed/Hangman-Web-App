@@ -1,0 +1,342 @@
+body {
+	background-color: #e06b08;
+	background-image:
+		radial-gradient(circle at 1px 1px, #fff 1px, transparent 0),
+		radial-gradient(circle at 10px 10px, #fff 1px, transparent 0);
+	background-size: 20px 20px;
+	margin: 0;
+	padding: 0;
+}
+
+.container {
+	background-color: #455a64;
+	width: min(600px, 80vw);
+	margin: 20px auto;
+	padding: 20px 0;
+	border: 2px solid #263238;
+	border-radius: 12px;
+	text-align: center;
+}
+
+h2 {
+	margin-top: 0;
+}
+
+.input-row>* {
+	display: inline-block;
+	margin: 0 5px;
+}
+
+/* Logo */
+
+.logo {
+	height: 5em;
+	padding: 0.5em;
+	will-change: filter;
+	transition: filter 300ms;
+}
+
+.logo:hover {
+	filter: drop-shadow(0 0 2em #ff7043);
+}
+
+/*Description*/
+
+.title {
+	font-size: 60px;
+	margin: 20px 0;
+}
+
+.description {
+	font-size: 20px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+label {
+	margin-bottom: 8px;
+	font-weight: bold;
+	font-size: 40px;
+	margin-right: 10px;
+}
+
+button {
+	cursor: pointer;
+	color: #263238;
+}
+
+button:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+input {
+	color: #263238;
+}
+
+a {
+	color: #7bf;
+}
+
+/*Levels*/
+
+select {
+	padding: 8px 12px;
+	font-size: 35px;
+	border-radius: 6px;
+	background-color: #263238;
+}
+
+/*Play button*/
+
+.menu-button {
+	display: inline-block;
+	margin: 10px;
+	padding: 20px 40px;
+	font-size: 30px;
+	background-color: #ffab40;
+	border: 2px solid #fffb00;
+	box-shadow: 0 0 10px #fffb00;
+	border-radius: 8px;
+	color: white;
+	cursor: pointer;
+	transition: 0.2s;
+}
+
+.menu-button:not(:disabled):hover {
+	background-color: #ff7043;
+	transform: scale(1.1);
+}
+
+/* play page style */
+
+.keyboard {
+	margin-top: 20px;
+	display: grid;
+	grid-template-columns: repeat(13, 1fr);
+	gap: 5px;
+	max-width: min(550px, 75vw);
+	margin-left: auto;
+	margin-right: auto;
+}
+
+@media screen and (max-width: 600px) {
+	.keyboard {
+		grid-template-columns: repeat(7, 1fr);
+	}
+}
+
+.key {
+	padding: 8px;
+	font-size: 14px;
+}
+
+/* editor page style */
+
+ul {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 40px;
+	text-align: left;
+}
+
+ul>li {
+	word-break: break-all;
+}
+
+.delete-button {
+	display: inline-block;
+	margin: 0 5px;
+	border-radius: 100%;
+	font-weight: 700;
+	color: #ff7043;
+}
+
+/* login style */
+
+.login {
+	background-color: #e06b08;
+	width: min(300px, 40vw);
+	margin: 20px auto;
+	padding: 20px 0;
+	border: 2px solid #263238;
+	border-radius: 12px;
+	text-align: center;
+}
+
+.login>input {
+	display: block;
+	width: 80%;
+	margin: 5px auto;
+}
+
+/* user bar */
+
+.user-bar {
+	position: fixed;
+	top: 15px;
+	right: 20px;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	background: #455a64;
+	border: 2px solid #263238;
+	padding: 8px 12px;
+	border-radius: 8px;
+}
+
+.user-bar>* {
+	font-size: 14px;
+	color: white;
+}
+
+.user-bar>button {
+	background: #ff3f3f;
+	border: none;
+	padding: 5px 10px;
+	border-radius: 5px;
+	cursor: pointer;
+	display: flex;
+	flex-direction: column;
+	gap: 5px;
+}
+
+/* multiplayer page */
+
+.multiplayer-container {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	justify-content: space-between;
+}
+
+.multiplayer-actions {
+	margin: 15px 0;
+}
+
+.multiplayer-actions>* {
+	display: inline-block;
+	margin: 0 5px;
+}
+
+/* multiplayer list */
+
+.player-list {
+	background: #455a64;
+	padding: 16px;
+	border: 2px solid #263238;
+	border-radius: 12px;
+	color: white;
+	box-sizing: border-box;
+}
+
+.player-list-title {
+	margin-bottom: 10px;
+	text-align: center;
+}
+
+.player-list-container {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.player-card {
+	background: #cf5f00;
+	padding: 10px;
+	border-radius: 8px;
+	transition: 0.2s;
+	border: 2px solid #ff7f1f;
+}
+
+.player-card.guessed {
+	background: #1f7a1f;
+	border-color: #2ecc71;
+}
+
+.player-card.lost {
+	background: #7a1f1f;
+	border-color: #cc2e71;
+}
+
+.player-name {
+	font-weight: bold;
+	margin-bottom: 4px;
+}
+
+.player-stats {
+	display: flex;
+	justify-content: space-between;
+	font-size: 0.9rem;
+}
+
+@media screen and (min-width: 1100px) {
+	.player-list {
+		position: absolute;
+		left: 20px;
+		top: 20px;
+		width: 200px;
+		max-height: 80vh;
+		overflow-y: auto;
+	}
+}
+
+@media screen and (max-width: 1100px) {
+	.player-list {
+		position: relative;
+		border-radius: 12px 12px 0 0;
+	}
+
+	.player-list-container {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	}
+}
+
+/* user management */
+
+.user-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 16px;
+	margin: 20px;
+}
+
+.user-card {
+	background: #cf5f00;
+	color: white;
+	padding: 10px;
+	border-radius: 12px;
+	border: 2px solid #ff7f1f;
+	transition: 0.2s;
+	overflow-wrap: anywhere;
+}
+
+.role {
+	padding: 2px 8px;
+	border-radius: 6px;
+	font-size: 0.8rem;
+	text-transform: uppercase;
+}
+
+.role.admin {
+	background: #8e44ad;
+}
+
+.role.user {
+	background: #2980b9;
+}
+
+.user-delete {
+	width: 100%;
+	padding: 8px;
+	border: none;
+	border-radius: 6px;
+	background: #bf0000;
+	color: white;
+	cursor: pointer;
+	transition: 0.2s;
+}
+
+.user-delete:not(:disabled):hover {
+	background: #ef0000;
+}
